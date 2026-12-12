@@ -11,7 +11,7 @@ A personal portfolio website for Ahmed Shokr, a first-year Computer Science stud
 Work in progress. The Featured Projects section currently holds placeholder entries (sales dashboard, cybersecurity lab, network topology lab) that will be replaced with real projects and links.
 
 ## Run locally
-Open `index-1.html` in a browser. No build step needed.
+Open `index.html` in a browser. No build step needed.
 
 ## Author
 Ahmed Shokr, Egypt. GitHub: [@ahmedshokr2](https://github.com/ahmedshokr2)
